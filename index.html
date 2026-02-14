@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Valentine's Day Neha ❤️</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <!-- Heart Cursor Trail Canvas -->
+    <canvas id="heartCanvas"></canvas>
+
+    <!-- Falling Petals -->
+    <div class="petals"></div>
+
+    <!-- 🔊 Music Start Overlay -->
+    <div id="musicOverlay">
+        <div class="overlay-box">
+            <h2>💖 Welcome Neha 💖</h2>
+            <p>Click below to start your Valentine surprise…</p>
+            <button id="startMusicBtn">Play Music ❤️</button>
+        </div>
+    </div>
+
+    <!-- 🎵 MUSIC FILES -->
+    <audio id="song1" src="perfect_ed_sheeran.mp3" preload="auto"></audio>
+    <audio id="song2" src="perfect.mp3" preload="auto"></audio>
+
+    <!-- 🌹 SECTION 1 — HOMEPAGE -->
+    <section id="home" class="section">
+        <div class="home-content">
+            <h1 class="main-title">Happy Valentine's Day Neha ❤️</h1>
+            <p class="subtitle">A small surprise… from a heart that loves you.</p>
+
+            <!-- Typewriter Text -->
+            <div id="typewriter"></div>
+
+            <!-- Valentine Proposal Image -->
+            <img src="valentine-proposal.jpg" class="hero-img" alt="Valentine Proposal">
+        </div>
+    </section>
+
+    <!-- 🌸 SECTION 2 — Valentine Week (7–14 Feb) -->
+    <section id="events" class="section">
+        <h2 class="section-title">Valentine Week For You ❤️</h2>
+
+        <div class="events-container">
+            <!-- Left Side: Event Cards -->
+            <div class="cards">
+
+                <div class="card">
+                    <h3>7 Feb — Rose Day 🌹</h3>
+                    <p>For every heartbeat, a rose for you.</p>
+                </div>
+
+                <div class="card">
+                    <h3>8 Feb — Propose Day 💍</h3>
+                    <p>My heart chose you long before I did.</p>
+                </div>
+
+                <div class="card">
+                    <h3>9 Feb — Chocolate Day 🍫</h3>
+                    <p>You're sweeter than any chocolate on Earth.</p>
+                </div>
+
+                <div class="card">
+                    <h3>10 Feb — Teddy Day 🧸</h3>
+                    <p>I wish I could hug you like this teddy.</p>
+                </div>
+
+                <div class="card">
+                    <h3>11 Feb — Promise Day 🤝</h3>
+                    <p>I promise to choose you in every lifetime.</p>
+                </div>
+
+                <div class="card">
+                    <h3>12 Feb — Hug Day 🤗</h3>
+                    <p>One day, my arms will be your home.</p>
+                </div>
+
+                <div class="card">
+                    <h3>13 Feb — Kiss Day 💋</h3>
+                    <p>A kiss you feel even when miles apart.</p>
+                </div>
+
+                <div class="card special">
+                    <h3>14 Feb — Valentine's Day ❤️</h3>
+                    <p>You are my today, my tomorrow, my forever.</p>
+                </div>
+
+            </div>
+
+            <!-- Right Side: Image -->
+            <div class="events-image">
+                <img src="couple-lanterns.jpg" alt="Couple watching lanterns">
+            </div>
+        </div>
+    </section>
+
+    <!-- 🎁 SECTION 3 — ABOUT HER -->
+    <section id="about" class="section">
+        <h2 class="section-title">About You, Neha 💖</h2>
+
+        <button id="playSpecialSong" class="music-btn">Play Special Song 💖</button>
+
+        <p class="about-text">
+            The first time I saw you in the assembly ground… I don't know why, but everything suddenly felt quiet around me. After that, I kept noticing you again and again — sometimes when you were studying so sincerely in class, sometimes when you sat under the tree during physical period talking with your friends, and sometimes even outside the school when our paths crossed for a moment.
+            <br><br>
+            I remember the annual function… and I remember that last time in the physics lab — you were standing there, and for a second, I forgot the whole world.
+            <br><br>
+            You are the most beautiful person I've ever known… inside and out. Your smile makes my world brighter.
+        </p>
+
+        <!-- 🎁 Surprise Gift Animation -->
+        <div class="gift-container">
+            <div class="gift-box" id="giftBox">
+                <div class="box-top"></div>
+                <div class="box-body"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 💍 FINAL PROPOSAL POPUP -->
+    <div id="proposalPopup">
+        <div class="proposal-content">
+            <h2>Neha… 💖</h2>
+            <p>Like moon needs night, I ask softly, Will You be mine ?</p>
+            <p class="signature">Yours forever, Vikas</p>
+        </div>
+    </div>
+
+    <!-- JS File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
